@@ -1,14 +1,14 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-//Structure of a Node
+// Structure for a Node
 struct Node {
     int data;
     struct Node* left;
     struct Node* right;
 };
 
-//function to create a new Node
+// Function to create a new Node
 struct Node* createNode(int data) {
     struct Node* newNode = (struct Node*)malloc(sizeof(struct Node));
     newNode->data = data;
